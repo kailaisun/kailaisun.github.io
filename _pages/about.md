@@ -66,7 +66,7 @@ I have published more than 20 first-author papers in top international journals 
 
 # 🔥 News
 
-- *2026.11.17*: 🎉🎉 Our paper (**Corresponding author**) is accepted:[Hierarchical Control Framework Integrating Large Language Models with Reinforcement Learning for Decarbonized HVAC Operation](https://arxiv.org/abs/2603.26050).  Dianyu Zhong, Tian Xing, **Kailai Sun**<sup>\*</sup>, Xu Yang, Heye Huang, Irfan Qaisar, Tinggang Jia, Shaobo Wang, Qianchuan Zhao<sup>\*</sup>. *Advanced Engineering Informatics* (**AEI**). (2026).(**Top** , SCI,  JCR Q1, IF:**11.5**).  
+- *2026.11.17*: 🎉🎉 Our paper (**Corresponding author**) is accepted:[Hierarchical Control Framework Integrating Large Language Models with Reinforcement Learning for Decarbonized HVAC Operation](https://www.sciencedirect.com/science/article/abs/pii/S1474034626011821).  Dianyu Zhong, Tian Xing, **Kailai Sun**<sup>\*</sup>, Xu Yang, Heye Huang, Irfan Qaisar, Tinggang Jia, Shaobo Wang, Qianchuan Zhao<sup>\*</sup>. *Advanced Engineering Informatics* (**AEI**). (2026).(**Top** , SCI,  JCR Q1, IF:**11.5**).  [Axriv](https://arxiv.org/abs/2603.26050)
 
 - *2026.11.12*: 🎉🎉🎉 My paper (**First author**) is accepted: [DySENSE: Dynamic Spatiotemporal ENergy Synthesis and Emulation with Satellite Imagery.](https://arxiv.org/abs/2611.17878) **Kailai Sun**, Zijie Gao, Can Rong, Mingyi He, Alok Prakash, Baoshen Guo, Shenhao Wang, Jinhua Zhao. *Proceedings of the 33nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining*  (**KDD 2027**, CCF-A). [Code.](https://github.com/kailaisun/DySENSE) [MUSE2](https://huggingface.co/datasets/skl24/MUSE2).
 
@@ -562,9 +562,9 @@ Xiaofei Yu (2026-present; Renming University Ph.D.)\
 Yanyu Mao (2026-present; NTU Bachelor)\
 Mingyi He (2025-present; MIT Ph.D.; U.S)\
 Wenqi Bai (2026-present; Tsinghua Ph.D.)\
+Shengze Huang (2026-present; Tsinghua Master)\
 Xiaochen Chang (2026-present; Chinese Academy of Social Sciences Ph.D.; now at Renlab; China)\
 Junkai Chen (2026-present; Chinese Academy of Sciences Ph.D.; now at Renlab; China)\
-Shengze Huang (2026-present; Tsinghua Master; now at Renlab; China)\
 Zhuoyu Wang (2025-present; NUS Master; now at NUS Ubicomp Lab and Renlab)\
 Hongjian Zhang (2026-present; CUHK Master; now at Renlab; China)\
 
